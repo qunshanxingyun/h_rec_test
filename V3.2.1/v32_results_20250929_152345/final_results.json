@@ -1,0 +1,27 @@
+{
+  "model_version": "V3.2.1",
+  "hyperparameters": {
+    "embedding_dim": 128,
+    "symptom_gcn_layers": 3,
+    "propagation_loss_weight": 0,
+    "contrastive_tau": 0.1,
+    "learning_rate": 0.001,
+    "batch_size": 512,
+    "seed": 2023
+  },
+  "improvements": {
+    "manifold_aligned_initialization": true,
+    "propagation_contrastive_loss": true
+  },
+  "final_metrics": {
+    "P@5": 0.2918702798756108,
+    "R@5": 0.21140061541339683,
+    "F1@5": 0.24520216592756408,
+    "P@10": 0.23023841255738192,
+    "R@10": 0.3279164439946787,
+    "F1@10": 0.27053051901467945,
+    "P@20": 0.1684658670220643,
+    "R@20": 0.47209291544035414,
+    "F1@20": 0.2483192627814746
+  }
+}
